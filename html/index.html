@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 30px auto;
+            padding: 0 15px;
+        }
+        label {
+            display: inline-block;
+            width: 220px;
+            margin: 8px 0;
+        }
+        input, button {
+            padding: 6px;
+            margin: 4px 0;
+            width: 220px;
+        }
+        button {
+            width: auto;
+            padding: 8px 16px;
+            cursor: pointer;
+        }
+        .erro {
+            color: #c00;
+            font-weight: bold;
+        }
+        .sucesso {
+            color: #080;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Inscrição</h2>
+
+    <form id="form-inscricao">
+        
+        <div>
+            <label>Nome completo:</label>
+            <input type="text" id="nome" required>
+        </div>
+
+        <div>
+            <label>Idade:</label>
+            <input type="number" id="idade" min="0" required>
+        </div>
+
+        <div>
+            <label>Nível de experiência (1–10):</label>
+            <input type="number" id="nivel" min="1" max="10">
+        </div>
+
+        <div>
+            <label>Senha:</label>
+            <input type="password" id="senha1" required>
+        </div>
+
+        <div>
+            <label>Confirmar senha:</label>
+            <input type="password" id="senha2" required>
+        </div>
+
+        <div>
+            <label>É estudante?</label>
+            <input type="checkbox" id="estudante">
+        </div>
+
+        <div style="margin-top: 20px;">
+            <button type="button" onclick="validarInscricao()">Validar Inscrição</button>
+        </div>
+
+    </form>
+
+    <p id="mensagem"></p>
+
+    <!-- Importa o JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
